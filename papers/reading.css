@@ -1,0 +1,89 @@
+.paper[id] { scroll-margin-top: 5.5rem; }
+.paper .synopsis {
+  max-width: 82ch;
+  margin-top: .48rem;
+  color: var(--body);
+  font-size: .985rem;
+  line-height: 1.58;
+  text-wrap: pretty;
+}
+.paper-list .paper-tools { margin-top: .46rem; }
+.paper h3 a:not(.pdf-link) { text-underline-offset: .15em; }
+.reading .measure { width: min(47rem, calc(100% - 5rem)); margin-inline: auto; }
+.reader-nav { min-height: 4.4rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.reader-nav a { display: inline-flex; align-items: center; gap: .48rem; min-height: 2.75rem; font-size: .94rem; font-weight: 550; color: var(--green); }
+.reader-nav a:hover, .record-links a:hover, .citation-bar a:hover { color: var(--rust); text-decoration-color: currentColor; }
+.reader-nav .back span { font: 1.45rem/1 var(--serif); }
+.reader-nav .file { color: var(--rust); }
+.reader-nav .file:hover { color: var(--green); }
+.reading main { padding-block: clamp(2rem, 5.5vw, 4.5rem) 4rem; }
+.paper-head { padding-bottom: 1.8rem; border-bottom: 2px solid var(--green); }
+.paper-head .discipline { font-size: .8rem; letter-spacing: .08em; gap: .7rem; }
+.paper-head .discipline i { flex: none; }
+.paper-head h1 {
+  font: 500 clamp(2.05rem, 5.3vw, 3.08rem)/1.1 var(--serif);
+  color: var(--green);
+  letter-spacing: -.035em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.byline { font: 500 1.32rem/1.48 var(--serif); margin-top: .95rem; color: var(--ink); }
+.publication { color: var(--muted); font-size: 1rem; line-height: 1.55; margin-top: .15rem; }
+.record-links, .citation-bar { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: 1.35rem; row-gap: .52rem; }
+.record-links { margin-top: .8rem; }
+.record-links a, .citation-bar a {
+  color: var(--green); font-size: .92rem; font-weight: 550; line-height: 1.6;
+  text-decoration: underline; text-decoration-color: #a8b7aa; text-underline-offset: .2em;
+  overflow-wrap: anywhere;
+}
+.reading h2 { font-size: 1.52rem; margin-bottom: .62rem; }
+.abstract { margin-top: 1.72rem; }
+.abstract p, .statement p {
+  font: 400 clamp(1.13rem, 1.8vw, 1.24rem)/1.67 var(--serif);
+  color: #293934;
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+}
+.abstract p + p { margin-top: .84rem; }
+.reading sub, .reading sup { font-size: .73em; line-height: 0; }
+.statement { border-left: 2px solid var(--rust); margin-top: 1.45rem; padding-left: 1.2rem; }
+.statement h2 { color: var(--rust); letter-spacing: -.01em; font-size: 1.14rem; margin-bottom: .3rem; }
+.statement p { font-size: 1.11rem; line-height: 1.58; }
+.formula { white-space: nowrap; }
+.topics { margin-top: 1.65rem; color: var(--muted); }
+.topics h2 { font: 600 .9rem/1.5 var(--sans); letter-spacing: 0; margin-bottom: .3rem; }
+.topics p { font-size: .95rem; line-height: 1.7; text-wrap: pretty; }
+.paper-end { margin-top: 1.55rem; padding-top: 1.22rem; border-top: 1px solid var(--line); }
+.citation-bar > a span { font-weight: 400; }
+.citation-bar .citation summary { font-size: .92rem; }
+.reading .citation-box { margin-top: .7rem; }
+.reading .bib-download { margin-inline-start: .7rem; font-size: .85rem; }
+@media (max-width: 43rem) {
+  .reading .measure { width: calc(100% - 2.5rem); }
+  .reader-nav { min-height: 3.6rem; }
+  .reader-nav a { font-size: .88rem; }
+  .paper-head { padding-bottom: 1.3rem; }
+  .paper-head .discipline { font-size: .74rem; }
+  .paper-head h1 { line-height: 1.13; }
+  .byline { margin-top: .7rem; font-size: 1.18rem; }
+  .publication { font-size: .94rem; }
+  .abstract { margin-top: 1.3rem; }
+  .statement { padding-left: .9rem; }
+  .topics { margin-top: 1.28rem; }
+  .reading h2 { margin-bottom: .36rem; }
+  .paper .synopsis { font-size: .94rem; }
+}
+@media (max-width: 23rem) {
+  .reading .measure { width: calc(100% - 2rem); }
+  .paper-head .discipline i { display: none; }
+  .paper-head h1 { font-size: 1.86rem; }
+  .reader-nav { gap: .5rem; }
+}
+@media print {
+  .reading main { padding: 0; }
+  .reading .measure { width: 100%; }
+  .paper-end, .reader-nav { display: none; }
+  .abstract, .statement { break-inside: avoid; }
+  .paper-head h1 { font-size: 24pt; }
+  .abstract p, .statement p { font-size: 11.5pt; }
+}
